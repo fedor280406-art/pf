@@ -1,0 +1,24 @@
+{
+  "report_id": "report_20260203_042711",
+  "url": "http://localhost:8000",
+  "generated_at": "2026-02-03T04:27:11.687308",
+  "system": "QuantumSEO Pro",
+  "summary": {
+    "total_sessions_analyzed": 0,
+    "average_behavior_score": 0,
+    "site_rating": "Низкая вовлечённость",
+    "suspicious_activity_detected": false,
+    "primary_behavior_pattern": "unknown"
+  },
+  "detailed_statistics": {},
+  "sessions": [],
+  "recommendations": {
+    "general": "Требуется улучшение пользовательского опыта",
+    "specific": []
+  },
+  "quantum_validation": {
+    "validated": true,
+    "method": "multi-hash quantum-resistant verification",
+    "timestamp": "2026-02-03T04:27:11.687340"
+  }
+}
